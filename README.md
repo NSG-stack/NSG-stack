@@ -1,16 +1,23 @@
-## Hi there 👋
-
-<!--
-**NSG-stack/NSG-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Perfil de ingeniero
+## **Nombre:** Nicolas Silva garcía
+### **Edad:** 19
+### **Ciudad:** Bogotá
+### **País:** Colombia
+### **GitHub:** https://github.com/NSG-stack
+### **Correo:** sivagr.nc@gmail.com Ó silvag.n@javeriana.edu.co
+## **Habilidades:**
+* **Lenguajes:** Java, C++, JavaScript, Go
+* **Herramientas:** Git, GitHub, Visual Studio Code, Antigravity, Docker y Podman
+* **Bases de datos:** SQL developer, MongoDB
+* **Idiomas:** Español, Inglés, Frances (nivel A1)
+## **Cualidades:**
+* **Trabajo en equipo** 
+* **Resiliencia** 
+* **Creatividad** 
+* **Organización obsesiva y milimétrica**
+* **Comunicación**
+* **Resolucion de problemas**
+## **Intereses**
+* Programación
+* Deportes de combate
+* Gimnasio
